@@ -1,15 +1,22 @@
-import { CastCrewCard } from "../Card/CastCrewCard";
+import { CrewCard } from "../Card/CrewCard";
 import { Carousel } from "./Carousel";
 
-export const CrewCardCarousel = () => (
-  <section className='mb-2'>
-    <h2 className='text-xl font-semibold mb-2 text-black'>Crew</h2>
-    <Carousel>
-      {Array(12)
-        .fill(0)
-        .map((_, i) => (
-          <CastCrewCard key={i} />
+export const CrewCardCarousel = ({ crew }) => {
+  if (!crew?.length) return null;
+
+  return (
+    <section>
+      <h2 className='text-xl font-semibold mb-2'>Crew</h2>
+      <Carousel>
+        {crew.map((member, i) => (
+          <CrewCard
+            key={i}
+            name={member.name}
+            role={member.role}
+            imageUrl={member.imageUrl}
+          />
         ))}
-    </Carousel>
-  </section>
-);
+      </Carousel>
+    </section>
+  );
+};

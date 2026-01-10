@@ -1,0 +1,35 @@
+[
+{
+  "title": "Dhurandhar",
+  "imageUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/dhurandhar-et00452447-1764571309.jpg",
+  "poster": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/dhurandhar-et00452447-1764571309.jpg",
+  "overview": "Dhurandhar is a genre-bending, edge-of-the-seat action thriller with big stars playing iconic characters. Told with audacious swagger, the story follows a mysterious \"traveller\" as he slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
+  "releaseDate": "2025-12-05",
+  "genre": ["Action", "Thriller"],
+  "language": ["Hindi"],
+  "duration": 210,
+  "rating": 9.3,
+  "cast": [
+    { "actor": "Ranveer Singh", "role": "Hamza Ali Mazari / Jasikirat Singh Rangi" },
+    { "actor": "Akshaye Khanna", "role": "Rehman Dakait" },
+    { "actor": "Sanjay Dutt", "role": "SP Chaudhary Aslam" },
+    { "actor": "R. Madhavan", "role": "Ajay Sanyal" },
+    { "actor": "Arjun Rampal", "role": "Major Iqbal" },
+    { "actor": "Sara Arjun", "role": "Yalina Jamali" },
+    { "actor": "Rakesh Bedi", "role": "Jameel Jamali" },
+    { "actor": "Danish Pandor", "role": "Uzair Baloch" },
+    { "actor": "Naveen Kaushik", "role": "Donga" },
+    { "actor": "Saumya Tandon", "role": "Ulfat" },
+    { "actor": "Manav Gohil", "role": "Sushant Bansal" },
+    { "actor": "Akash Khurana", "role": "Devarat Kapoor" },
+    { "actor": "Bimal Oberoi", "role": "Shirani" }
+  ],
+  "crew": [
+    { "name": "Aditya Dhar", "role": "Director, Producer" },
+    { "name": "Jyoti Deshpande", "role": "Producer" },
+    { "name": "Lokesh Dhar", "role": "Producer" },
+    { "name": "Jio Studios", "role": "Presenter" },
+    { "name": "B62 Studios", "role": "Production House" }
+  ]
+}
+]

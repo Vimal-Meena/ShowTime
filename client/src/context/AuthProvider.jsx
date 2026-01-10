@@ -51,7 +51,7 @@ export const AuthProvider = ({ children }) => {
       const token = localStorage.getItem("authToken");
       if (token) {
         try {
-          const data = await authAPI.getMe();
+          const data = await authAPI.getProfile();
           if (isMountedRef.current) {
             setUser(data.user);
             setIsAuthenticated(true);
@@ -109,7 +109,7 @@ export const AuthProvider = ({ children }) => {
     try {
       await authAPI.signUp(userData);
       if (isMountedRef.current) {
-        showSignUpModal(false);
+        setShowSignUpModal(false);
         setShowSignInModal(true); // Sign In after successful Sign Up
       }
       return { success: true, message: "Sign Up successful. Please Sign In." };

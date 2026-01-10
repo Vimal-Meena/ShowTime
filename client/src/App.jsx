@@ -1,4 +1,3 @@
-
 import Header from "./header/Header"
 import Home from "./home/Home"
 import AllRoutes from "./routes/AllRoutes";

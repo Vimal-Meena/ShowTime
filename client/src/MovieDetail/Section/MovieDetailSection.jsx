@@ -1,9 +1,9 @@
-export const MovieDetailSection = () => {
+export const MovieDetailSection = ({ movie }) => {
   return (
-    <section className='relative w-full h-[480px] text-white'>
+    <section className='relative w-full h-[480px] text-white overflow-hidden'>
       {/* Background */}
       <div
-        className='absolute inset-0 bg-cover bg-center'
+        className='absolute inset-0 bg-no-repeat bg-center'
         style={{
           backgroundImage: `
             linear-gradient(
@@ -13,18 +13,21 @@ export const MovieDetailSection = () => {
               rgba(26,26,26,0.2) 70%,
               rgba(26,26,26,0) 100%
             ),
-            url(https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xxlarge/avengers-end-game-et00090482-07-12-2018-06-50-21.jpg)
+            url(${movie.poster})
           `,
+          backgroundSize: "contain",
+          backgroundPosition: "left 95% top 60%",
         }}
       />
 
+      {/* Content */}
       <div className='relative z-10 max-w-7xl mx-auto h-full px-8 flex items-center'>
-        <div className='flex gap-10'>
+        <div className='flex gap-12 items-center'>
           {/* Poster */}
           <div className='w-[260px] h-[420px] shrink-0'>
             <div className='h-full rounded-2xl overflow-hidden shadow-2xl'>
               <img
-                src='https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/avengers-end-game-et00090482-07-12-2018-06-50-21.jpg'
+                src={movie.imageUrl}
                 className='w-full h-full object-cover'
                 alt='poster'
               />
@@ -33,7 +36,7 @@ export const MovieDetailSection = () => {
 
           {/* Info */}
           <div className='max-w-[480px] flex flex-col justify-center space-y-5'>
-            <h1 className='text-3xl font-bold'>Avengers: Endgame</h1>
+            <h1 className='text-3xl font-bold'>{movie.title}</h1>
 
             {/* Rating */}
             <div className='flex items-center gap-4'>
@@ -65,14 +68,14 @@ export const MovieDetailSection = () => {
                   {f}
                 </span>
               ))}
-                {["English", "Tamil"].map((l) => (
-                  <span
-                    key={l}
-                    className='px-3 py-1 border border-gray-400 rounded-md'
-                  >
-                    {l}
-                  </span>
-                ))}
+              {["English", "Tamil"].map((l) => (
+                <span
+                  key={l}
+                  className='px-3 py-1 border border-gray-400 rounded-md'
+                >
+                  {l}
+                </span>
+              ))}
             </div>
 
             <button className='mt-6 bg-red-600 hover:bg-red-700 px-10 py-3 rounded-lg font-semibold w-fit'>
